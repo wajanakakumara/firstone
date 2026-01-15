@@ -1,0 +1,2 @@
+# firstone
+simple python script
