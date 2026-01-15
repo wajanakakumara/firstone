@@ -1,0 +1,1 @@
+print("Hello welcome to the python beginner world",",You are lucky to here and Best of luck !!")
